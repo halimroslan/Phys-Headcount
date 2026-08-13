@@ -1,5 +1,5 @@
 import React, { useState, useMemo } from 'react';
-import { Plus, Download, Save, Trash2, Github } from 'lucide-react';
+import { Plus, Download, Trash2 } from 'lucide-react';
 import './index.css';
 
 const MAX_MARKS = {
